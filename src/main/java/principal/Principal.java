@@ -18,7 +18,7 @@ public class Principal {
         public static void main(String[] args) {
             try {
                 String endereco = JOptionPane.showInputDialog("Digite o endereço: ");
-                int porta = Integer.parseInt(JOptionPane.showInputDialog("Digite a porta: "));
+                int porta = Integer.parseInt(JOptionPane.showInputDialog("Digite a porta:  "));
                 Socket sock = new Socket(endereco, porta);
                 PrintWriter out = new PrintWriter(sock.getOutputStream(), true);
                 BufferedReader in = new BufferedReader(new InputStreamReader(sock.getInputStream()));
